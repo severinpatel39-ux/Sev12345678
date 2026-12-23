@@ -1,0 +1,1 @@
+ELEVATE early-access starter. Upload all files to a static host such as GitHub Pages or Netlify. The checklist is saved in this browser on this device. Timetable date begins 19 December 2026. This is a starter version; it does not import data from the old Replit app.
